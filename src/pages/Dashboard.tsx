@@ -248,8 +248,8 @@ const Dashboard = () => {
                 </div>
                 <div className="flex-1">
                   <h4 className="text-xl font-semibold text-gray-900">মোহাম্মদ রহিম</h4>
-                  <p className="text-gray-600">ornobo851@gmail.com</p>
-                  <p className="text-gray-600">০১৭৫৪৯৫৮০০৮</p>
+                  <p className="text-gray-600">contact@gmail.com</p>
+                  <p className="text-gray-600">017********</p>
                 </div>
                 <button className="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors">
                   সম্পাদনা করুন
@@ -268,7 +268,7 @@ const Dashboard = () => {
                   <label className="block text-sm font-medium text-gray-700 mb-2">ফোন</label>
                   <input
                     type="tel"
-                    value="০১৭৫৪৯৫৮০০৮"
+                    value="017********"
                     className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                   />
                 </div>
@@ -276,7 +276,7 @@ const Dashboard = () => {
                   <label className="block text-sm font-medium text-gray-700 mb-2">ইমেইল</label>
                   <input
                     type="email"
-                    value="ornobo851@gmail.com"
+                    value="contact@gmail.com"
                     className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                   />
                 </div>

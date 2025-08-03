@@ -24,14 +24,14 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'ইমেইল',
-      info: 'ornobo851@gmail.com',
+      info: 'contact@gmail.com',
       description: 'যেকোনো প্রশ্নের জন্য আমাদের ইমেইল করুন',
       color: 'from-blue-500 to-indigo-600'
     },
     {
       icon: Phone,
       title: 'ফোন',
-      info: '০১৭৫৪৯৫৮০০৮',
+      info: '017********',
       description: 'সরাসরি কথা বলতে আমাদের কল করুন',
       color: 'from-green-500 to-teal-600'
     },

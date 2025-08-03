@@ -61,14 +61,14 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-green-500" />
-                <a href="mailto:ornobo851@gmail.com" className="text-gray-300 hover:text-white transition-colors">
-                  ornobo851@gmail.com
+                <a href="mailto:contact@gmail.com" className="text-gray-300 hover:text-white transition-colors">
+                  contact@gmail.com
                 </a>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-green-500" />
                 <a href="tel:01754958008" className="text-gray-300 hover:text-white transition-colors">
-                  ০১৭৫৪৯৫৮০০৮
+                  017********
                 </a>
               </div>
               <div className="flex items-center space-x-3">
